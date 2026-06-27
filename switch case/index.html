@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title> Intensivo: Switch Case JS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Arena Switch Case JavaScript</h1>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>📅 Desafio 1: O Calendário Dinâmico</h2>
+            <div class="form-group">
+                <label for="numDia">Digite um número de 1 a 7:</label>
+                <input type="number" id="numDia" placeholder="Ex: 2">
+            </div>
+            <button onclick="verificarDia()">Descobrir Dia</button>
+            <div class="resultado" id="res-dia">Resultado aguardando...</div>
+        </div>
+
+        <div class="card">
+            <h2>🚦 Desafio 2: O Controlador de Semáforo</h2>
+            <div class="form-group">
+                <label for="corSinal">Digite a cor (verde, amarelo, vermelho):</label>
+                <input type="text" id="corSinal" placeholder="Ex: verde">
+            </div>
+            <button onclick="verificarSemaforo()">Ativar Sinal</button>
+            <div class="resultado" id="res-semaforo">Resultado aguardando...</div>
+        </div>
+
+        <div class="card">
+            <h2>🥤 Desafio 3: Máquina de Bebidas (Vending Machine)</h2>
+            <div class="form-group">
+                <label for="codigoBebida">Digite o código da bebida (A1, B2, C3):</label>
+                <input type="text" id="codigoBebida" placeholder="Ex: A1">
+            </div>
+            <button onclick="pedirBebida()">Comprar Bebida</button>
+            <div class="resultado" id="res-bebida">Resultado aguardando...</div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0d1117;
+    color: #c9d1d9;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 { 
+    color: #58a6ff; 
+    margin-bottom: 30px; 
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.card {
+    background-color: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+h2 { 
+    margin-top: 0; 
+    color: #ff7b72; 
+    font-size: 1.2rem; 
+}
+
+.form-group {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+label { 
+    font-size: 0.9rem; 
+    color: #8b949e; 
+}
+
+input[type="text"], input[type="number"] {
+    background-color: #0d1117;
+    border: 1px solid #30363d;
+    padding: 10px;
+    border-radius: 4px;
+    color: #fff;
+    font-size: 1rem;
+}
+
+button {
+    background-color: #238636;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    font-weight: bold;
+    font-size: 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.2s;
+    width: 100%;
+}
+
+button:hover { 
+    background-color: #2ea043; 
+}
+
+.resultado {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #21262d;
+    border-left: 4px solid #58a6ff;
+    border-radius: 4px;
+    font-weight: bold;
+    min-height: 20px;
+}
